@@ -1,0 +1,22 @@
+@baseURL = http://localhost:3000
+
+### Teste da Rota Raiz
+GET {{baseURL}}/
+
+### Teste do Dashboard (Passa pelo Middleware)
+GET {{baseURL}}/dashboard
+
+### Teste de Usuário por ID (req.params)
+GET {{baseURL}}/usuarios/99
+
+### Teste de Produtos (req.query)
+GET {{baseURL}}/produtos?categoria=eletronicos&precoMaximo=1500
+
+### Teste de POST Produtos (req.body)
+POST {{baseURL}}/produtos
+Content-Type: application/json
+
+{
+    "nome": "Teclado Mecânico",
+    "preco": 350.0
+}
